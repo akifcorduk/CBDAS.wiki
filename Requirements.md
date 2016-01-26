@@ -3,7 +3,7 @@ _Version1.1_
 ![](http://asmarterplanet.com/mobile-enterprise/files/mobile-application-project-management.png)
 
 #Summary 
-This project  is about  providing a web and mobile application for only members of the CMPE Community to create and organize content and connect with each other in meaningful ways such as interests, experience, etc. Also System provides the ability to create events and to announce them. By the way this project mainly aims to increase communication among the members of CMPE department in non-academic manners by creating a closed network platform which has many functionalties to ease that.  
+Hastanın şikayetlerine göre, hastayı doğru birime yönlendiren ve istediği doktordan randevu almasını sağlayan bir sistemdir. Hastanın verdiği bilgiler ve şikayetler üzerine belirlenen ön tanılar, hastanın seçtiği doktora yardımcı olması için bildirilir.
 
 
 #Background 
@@ -19,19 +19,26 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
 
 ##1. Functional Requirements 
   * **1.1 User Requirements**
-   * _**1.1.1 Guests**_
-      * 1.1.1.1 Guests from Boğaziçi University Computer Engineering department shall be able to register to the system by writing an e-mail address and a password.
-      * 1.1.1.2 Guests should be able to  see only introduction provided by the system.
-   * _**1.1.2 Members**_
-      * 1.1.2.1 There shall be five account types: undergraduate, graduate, alumni, faculty member and staff. 
-      * 1.1.2.2 Members should be able to login to the system via their registered e-mail address and the password.
-      * 1.1.2.3 Members shall have a profile page which includes information, his/her interests, subscribed groups and events etc.
-      * 1.1.2.4 Members should be able to reset their password by an e-mail from the system when they forget their password.
-      * 1.1.2.5 Members should be able to decide privacy settings.
-      * 1.1.2.6 Members should be able to edit their profiles.
-      * 1.1.2.7 Members should be able to change the account type in case of status changes.
-      * 1.1.2.8 Members should be able to create a group or an event.
-      * 1.1.2.9 Members should be able to search an event, a group or a member
+   * **1.1.1 Patient**
+    * _**1.1.1.1 Registered**_
+       * Members should be able to login to the system via their registered e-mail address and the password.
+       * Members shall have a profile page which includes information, his/her medical history, appointments etc.
+       * Members can benefit from every functionality of the system including forming an appointment.
+       * Members should be able to reset their password by an e-mail from the system when they forget their password.
+       * Members should be able to edit their profiles.
+    * _**1.1.1.1 Non-Registered**_
+       * Guests shall be able to register to the system by filling the registration form.
+       * Guests can benefit from every functionality of the system except forming an appointment.
+       * To arrange an appointment guests have to register to the system.
+   * _**1.1.1 Doctor**_
+      * Doctors should be able to login to the system via their registered e-mail address and the password.
+      * Doctors shall have a profile page which includes information, his/her specialities, education, experiences etc.
+      * Doctors should be able to reset their password by an e-mail from the system when they forget their password.
+      * Doctors should be able to edit their profiles.
+      * Doctors should be able to view a table about appointments including:
+       * Patients’ profiles whom formed an appointment from him/her, except the Date and the time of the appointment.
+       * Pre-diagnosis of the patient which was created by the system. 
+       * previous appointments from other doctors.
   * **1.2 Event Requirements**
      * 1.2.1 Members should be able to join events with this application
      * 1.2.2 Members should be able to configure specify privacy settings of events.
@@ -137,3 +144,4 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
  * **Event:** Something that occurs in a certain place during a particular interval of time.
 
  * **Group:** A number of persons or things ranged or considered together as being related in some way.
+***
