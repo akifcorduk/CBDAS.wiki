@@ -19,76 +19,52 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
 
 ##1. Functional Requirements 
   * **1.1 User Requirements**
-   * **1.1.1 Patient**
-    * _**1.1.1.1 Registered**_
-       * Members should be able to login to the system via their registered e-mail address and the password.
-       * Members shall have a profile page which includes information, his/her medical history, appointments etc.
-       * Members can benefit from every functionality of the system including forming an appointment.
-       * Members should be able to reset their password by an e-mail from the system when they forget their password.
-       * Members should be able to edit their profiles.
-    * _**1.1.1.1 Non-Registered**_
-       * Guests shall be able to register to the system by filling the registration form.
-       * Guests can benefit from every functionality of the system except forming an appointment.
-       * To arrange an appointment guests have to register to the system.
-   * _**1.1.1 Doctor**_
+    * **1.1.1 Patient**
+      * _**1.1.1.1 Registered**_
+        * Members should be able to login to the system via their registered e-mail address and the password.
+        * Members shall have a profile page which includes information, his/her medical history, appointments etc.
+        * Members can benefit from every functionality of the system including forming an appointment.
+        * Members should be able to reset their password by an e-mail from the system when they forget their password.
+        * Members should be able to edit their profiles.
+      * _**1.1.1.2 Non-Registered**_
+        * Guests shall be able to register to the system by filling the registration form.
+        * Guests can benefit from every functionality of the system except forming an appointment.
+        * To arrange an appointment guests have to register to the system.
+    * **1.1.2 Doctor**
       * Doctors should be able to login to the system via their registered e-mail address and the password.
       * Doctors shall have a profile page which includes information, his/her specialities, education, experiences etc.
       * Doctors should be able to reset their password by an e-mail from the system when they forget their password.
       * Doctors should be able to edit their profiles.
       * Doctors should be able to view a table about appointments including:
-       * Patients’ profiles whom formed an appointment from him/her, except the Date and the time of the appointment.
-       * Pre-diagnosis of the patient which was created by the system. 
-       * previous appointments from other doctors.
-  * **1.2 Event Requirements**
-     * 1.2.1 Members should be able to join events with this application
-     * 1.2.2 Members should be able to configure specify privacy settings of events.
-     * 1.2.3 Members should be able to create and edit events by special tool of application.
-     * 1.2.4 System should be able to keep created events as much time as possible.
-     * 1.2.5 Members should be able to see according to their permission.
-     * 1.2.6 People who attend to the event should be able to communicate with other people under the event page.
-     * 1.2.7 Members should be able to share photograph albums and videos of the event.
-     * 1.2.8 Members should be able to see events which they attended on the their  user profile page and the others profile pages if they have permission.
-     * 1.2.9 System shall record all previous events which are created on the group on the event catalogue of the group . 
-  * **1.3 Group Requirements**
-   * _**1.3.1 The Creator**_
-      * 1.3.1.1 The creator should be able to set the name of the group.
-      * 1.3.1.2 The creator should be able to set the privacy options of the group, such as which contents shall be visible to the member who are not in the group.
-      * 1.3.1.3 The creator should be able to decide who may apply to the group, i.e. the groups shall be open or closed for certain member types, or invitation-only. 
-      * 1.3.1.4 The creator should be able to assign a moderator to the group.
-      * 1.3.1.5 The creator should be able to delete the group.
-      * 1.3.1.6 The creator is a moderator of the group.
-   * _**1.3.2 Moderators**_
-      * 1.3.2.1 Moderators should be able to view and accept the applications made by the member to the group.
-      * 1.3.2.2 Moderators should be able to  warn and remove an ill-behaving member.
-      * 1.3.2.3 Moderators should be able to delete inappropriate or not-related content.
-      * 1.3.2.4 Moderators shall be group members.
-   * _**1.3.3 Group Members**_
-      * 1.3.3.1 Group members should be able to share content related to the interest of the group. The content may be in the form of multimedia files.
-      * 1.3.3.2 Group members should be able to invite other member to join the group.
-  * **1.4 System Requirements**
-   * _**1.4.1 Automoderation**_
-      * 1.4.1.1 A person who misuses the system shall be banned such that people who shares inappropriate posts like commercial.
-      * 1.4.1.2 System shall defects the ad bots to prevent ads and commercial entries by outside of verified members.
-      * 1.4.1.3 Voting system should be able to provide an ability to remove unwanted topics by reporting from users.
-   * _**1.4.2 Platform Supports**_
-      * 1.4.2.1 The application shall provide support for android 2.3 or later versions.
-      * 1.4.2.2 The website shall provide support for IE 8 or later, Mozilla Firefox, Google Chrome, Opera, and Safari browsers.
-   * _**1.4.3 Semantic Tagging and Searching**_
-      * 1.4.3.1 The system should be able to tag topics and events by many aspects such kind of book, type of event, or creator of content, target group, etc.
-      * 1.4.3.2 The system shall provide search by user name, event name and group name options.
-      * 1.4.3.3 The system shall provide quick and accurate searching function to users to find the closest topics which user want to see by using tags of contents.
-      * 1.4.3.4 The system shall bring on results in case of a search, not only by word matching, but also considering the contextual meaning of the query.
-      * 1.4.3.5 The system shall relate the cases and make recommendations through cases by  bringing on contextually and semantically related cases as recommendations.
-      * 1.4.3.6 The system should provide to individuals be able to construct relationship among between semantic tags.
-   * _**1.4.4 Recomendations**_
-      * 1.4.4.1 The system should give recommendation which is about related events,topics etc. to user.
-      * 1.4.4.2 These recommendations should be created based on tags.
-      * 1.4.4.3 Recommendations should be accessible to users easily
-      
+        * Patients’ profiles whom formed an appointment from him/her, except the Date and the time of the appointment.
+        * Pre-diagnosis of the patient which was created by the system. 
+        * previous appointments from other doctors.
+  * **1.2 Pre-Diagnosis Requirements**
+    * !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    * Başka bi siteden aldığımız symptom checker ı bu aşamada kullanacağız
+    * Bundan elde ettiğimiz verilerden hastaya hangi bölüme gidiceğini söyleceğiz.
+    * Hasta öntanıları görmeyecek, sadece gideceği bölümü görecek.
+    * Öntanılar şikayetlerle birlikte doktora gösterilecek
+    * !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  * **1.3 Appointment Requirements**
+    * _**1.3.1 Patient**_
+      * Patient should have completed the pre-diagnosis application.
+      * Patient should be a registered user.
+      * Non-registered patients should be directed to registration page.
+      * Patients should be able to choose among possible departments that are resulted from pre-diagnosis system.
+      * Patients should be able to choose among listed doctors .
+      * Patients should be able to arrange an appointment from the calendar among available dates of the doctor.
+    * _**1.3.2 Doctor**_
+      * Doctor should be informed when an appoinment is arranged.
+      * Doctor should be able to inspect patients info from updated appointment table.
+      * Doctor should be able to change its available dates in the calendar.
+    * _**1.3.3 Hospital**_
+      * Available dates and time of the doctors must be provided by the hospial.
+  * **1.4 Post-Appointment requirements**
+    * Doctor must enter the final diagnosis of the patient.
+    * Final diagnosis of the patient will be added to medical history of the patient.
+    * System resulted medical history will be used to improve pre-diagnosis system.
 
-   * _**1.4.5 Notifications**_
-      * 1.4.5.1 System should be able to send e-mail to users who followed topics or events about changes. 
-      * 1.4.5.2 System should be able to send remote push notifications to Android Users about changes about interested contents.
 
 ##2. Non-Functional Requirements 
 
